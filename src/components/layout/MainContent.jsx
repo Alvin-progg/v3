@@ -1,7 +1,7 @@
 import React from "react";
 import About from "../sections/About";
 import Experience from "../sections/Experience";
-import Projects from "../sections/Projects"; // ✅ plural matches file name
+import Projects from "../sections/Projects"; // 
 import Contact from "../sections/Contact";
 
 const MainContent = ({ sectionsRef, isLargeScreen }) => {
