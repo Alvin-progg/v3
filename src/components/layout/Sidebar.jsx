@@ -32,28 +32,28 @@ const Sidebar = ({ activeSection, scrollToSection, isMobileLayout = false }) => 
             {/* Social links */}
             <div className="flex justify-center sm:justify-start gap-4 sm:gap-6 text-2xl sm:text-3xl text-slate-400 mb-12 sm:mb-16">
               <a 
-                href="#" 
+                href="https://www.facebook.com/alvin.sucke/" 
                 className="hover:text-teal-300 transition-colors duration-200"
                 aria-label="Facebook"
               >
                 <FaFacebook />
               </a>
               <a 
-                href="#" 
+                href="https://github.com/Alvin-progg" 
                 className="hover:text-teal-300 transition-colors duration-200"
                 aria-label="GitHub"
               >
                 <FaGithub />
               </a>
               <a 
-                href="#" 
+                href="https://www.instagram.com/aloyaalvin/" 
                 className="hover:text-teal-300 transition-colors duration-200"
                 aria-label="Instagram"
               >
                 <FaInstagram />
               </a>
               <a 
-                href="#" 
+                href="https://www.linkedin.com/in/alvin-aloya-45248b340/" 
                 className="hover:text-teal-300 transition-colors duration-200"
                 aria-label="LinkedIn"
               >
@@ -100,17 +100,17 @@ const Sidebar = ({ activeSection, scrollToSection, isMobileLayout = false }) => 
         </nav>
 
         {/* Social links */}
-        <div className="text-white flex gap-x-10 text-4xl pt-20">
-          <a href="#" className="hover:text-teal-300 transition-colors duration-200">
+        <div className="text-white flex gap-x-10 text-4xl pt-20 min-md:text-2xl">
+          <a href="https://www.facebook.com/alvin.sucke/" className="hover:text-teal-300 transition-colors text-gray-500 duration-200">
             <FaFacebook />
           </a>
-          <a href="#" className="hover:text-teal-300 transition-colors duration-200">
+          <a href="https://github.com/Alvin-progg" className="hover:text-teal-300 transition-colors text-gray-500 duration-200">
             <FaGithub />
           </a>
-          <a href="#" className="hover:text-teal-300 transition-colors duration-200">
+          <a href="https://www.instagram.com/aloyaalvin/" className="hover:text-teal-300 transition-colors text-gray-500 duration-200">
             <FaInstagram />
           </a>
-          <a href="#" className="hover:text-teal-300 transition-colors duration-200">
+          <a href="https://www.linkedin.com/in/alvin-aloya-45248b340/" className="hover:text-teal-300 transition-colors text-gray-500 duration-200">
             <FaLinkedin />
           </a>
         </div>

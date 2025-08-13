@@ -25,7 +25,7 @@ useEffect(() => {
     ? document.getElementById("main-scroll")
     : null;
 
-  if (isLargeScreen && !container) return; // wait until container exists
+  if (isLargeScreen && !container) return; 
 
   const handleScroll = () => {
     const viewHeight = isLargeScreen
@@ -67,7 +67,7 @@ useEffect(() => {
     window.addEventListener("scroll", handleScroll);
   }
 
-  handleScroll(); // run once
+  handleScroll(); 
 
   return () => {
     if (isLargeScreen) {
@@ -76,9 +76,9 @@ useEffect(() => {
       window.removeEventListener("scroll", handleScroll);
     }
   };
-}, [isLargeScreen]); // rerun only when layout changes
+}, [isLargeScreen]); 
 
-  // Watch for screen resize
+
   useEffect(() => {
     const handleResize = () => {
       setIsLargeScreen(window.innerWidth >= 1024);
@@ -90,7 +90,6 @@ useEffect(() => {
   return (
     <div className="bg-slate-900 min-h-screen">
       {isLargeScreen ? (
-        // Large screen: Split layout
         <div className="flex h-screen">
           <div className="w-1/2 xl:w-2/5 fixed h-full">
             <Sidebar
@@ -109,7 +108,6 @@ useEffect(() => {
           </div>
         </div>
       ) : (
-        // Small/Medium screens: Single column
         <div>
           <Sidebar
             activeSection={activeSection}
