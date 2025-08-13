@@ -1,6 +1,6 @@
 import React, { useRef, useState, useEffect } from "react";
 import Sidebar from "./components/layout/Sidebar";
-import MainContent from "./components/layout/Maincontent";
+import MainContent from "./components/layout/MainContent";
 
 const App = () => {
   const [activeSection, setActiveSection] = useState("about");
